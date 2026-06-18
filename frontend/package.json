@@ -11,7 +11,7 @@
     "serve:dist": "node serve-dist.mjs"
   },
   "dependencies": {
-    "@tailwindcss/vite": "^4.3.0",
+    "@tailwindcss/vite": "^4.3.1",
     "axios": "^1.13.2",
     "lucide-react": "^0.511.0",
     "react": "^19.2.6",
